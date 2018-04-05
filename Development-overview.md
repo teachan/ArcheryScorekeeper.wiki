@@ -4,7 +4,7 @@
 1. Initial development
     1. Develop "create round" HTML page
     1. Develop back end to save round to file
-    1. Develop "list rounds" HTML page
+    1. Develop "list rounds" HTML page (see [Jinja2 Templates](http://jinja.pocoo.org/docs/2.10/templates/))
 1. Database
     1. Install MySQL and a Flask module for handling db
     1. Change file I/O to database I/O
