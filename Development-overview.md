@@ -1,4 +1,4 @@
-1. Install Python and Flask
+1. Install Python and Flask (see [issue](https://github.com/entrity/placeholder/issues/1))
     1. Methods and objects and classes and constructors
     1. Importing modules
 1. Initial development
