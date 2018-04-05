@@ -1,5 +1,7 @@
-[Flask Quickstart](http://flask.pocoo.org/docs/0.12/quickstart/#quickstart) (tutorial)
-[Deployment](http://flask.pocoo.org/docs/0.12/deploying/#deployment)
+## References
+
+- [Flask Quickstart](http://flask.pocoo.org/docs/0.12/quickstart/#quickstart) (tutorial)
+- [Deployment](http://flask.pocoo.org/docs/0.12/deploying/#deployment)
 
 ## Starting the server (Windows development environment)
 
