@@ -7,7 +7,7 @@
     1. Install MySQL and a Flask module for handling db
     1. Change file I/O to database I/O
 1. GUI
-    1. Add canvas element drawing archery target
+    1. Add [canvas](https://www.w3schools.com/html/html5_canvas.asp) element to draw archery target
     1. Add javascript for interacting with archery target
     1. Add javascript for updating HTML form by use of archery target
 1. Support multiple users
