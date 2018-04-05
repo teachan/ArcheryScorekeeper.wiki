@@ -2,10 +2,10 @@
 
 - [Flask Quickstart](http://flask.pocoo.org/docs/0.12/quickstart/#quickstart) (tutorial)
 - [Deployment](http://flask.pocoo.org/docs/0.12/deploying/#deployment)
-
 - routing
     - [[http://flask.pocoo.org/docs/0.12/quickstart/#a-minimal-application]]
     - [[http://flask.pocoo.org/docs/0.12/quickstart/#variable-rules]]
+- HTML: [[http://jinja.pocoo.org/docs/2.10/templates/]]
 
 ## Starting the server (Windows development environment)
 
