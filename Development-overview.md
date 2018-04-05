@@ -1,5 +1,6 @@
 1. Install Python and Flask
-    1. Methods and objects and classes
+    1. Methods and objects and classes and constructors
+    1. Importing modules
 1. Initial development
     1. Develop "create round" HTML page
     1. Develop back end to save round to file
