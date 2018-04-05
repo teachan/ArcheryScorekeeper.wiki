@@ -3,6 +3,10 @@
 - [Flask Quickstart](http://flask.pocoo.org/docs/0.12/quickstart/#quickstart) (tutorial)
 - [Deployment](http://flask.pocoo.org/docs/0.12/deploying/#deployment)
 
+- routing
+    - [[http://flask.pocoo.org/docs/0.12/quickstart/#a-minimal-application]]
+    - [[http://flask.pocoo.org/docs/0.12/quickstart/#variable-rules]]
+
 ## Starting the server (Windows development environment)
 
 On command line:
