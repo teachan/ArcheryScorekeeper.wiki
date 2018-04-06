@@ -6,6 +6,8 @@ Objects are a way of organizing your program into groups of *attributes* and *be
 
 We can access these attributes and behaviours using a `.` in the format `<object>.<member>`. ("Member" is anything that *belongs to* an object. A member may be an attribute or behaviour.)
 
+A member gets called (executed) by putting parentheses at the end of the member name. If the member requires arguments (i.e. parameters), then those arguments should appear as comma-separated values in between the parentheses.
+
 E.g.
 ```python
 >>> myvar = 8
