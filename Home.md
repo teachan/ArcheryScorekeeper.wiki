@@ -77,7 +77,15 @@ class End:
   def how_many_arrows(self):
     return self.number_of_arrows
 
+  # Let's define a more complicated behaviour
+  def total_score(self):
+    sum = 0
+    for value in self.arrows:
+      sum = sum + value
+    return sum
+
 # Now let's create an object using our new class
-myobj = MyFirstClass(6)
-print(myobj.how_many_arrows())
+this_end = End(6)
+print(this_end.how_many_arrows())
+print(this_end.score())
 ```
