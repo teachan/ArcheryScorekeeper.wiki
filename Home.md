@@ -10,10 +10,10 @@ A member gets called (executed) by putting parentheses at the end of the member 
 
 E.g.
 ```python
->>> myvar = 8
->>> myvar.bit_length() # Access a method (behaviour)
-4
->>> myvar.denominator # Access a field (attribute)
+>>> number_of_arrows = 6
+>>> number_of_arrows.bit_length() # Access a method (behaviour)
+3
+>>> number_of_arrows.denominator # Access a field (attribute)
 1
 ```
 
@@ -64,18 +64,20 @@ Attributes are commonly called "fields" in programming parlance. Behaviours are 
 The constructor gets defined with a special name: `__init__`
 
 ```python
-class MyFirstClass:
+class End:
 
   # Let's define the constructor
-  def __init__(self, name):
+  def __init__(self, number_of_arrows):
     # Let's define an attribute called "name" whose value is equal to that of the argument "name"
-    self.name = name
+    self.number_of_arrows = number_of_arrows
+    # Let's define a more complicated attribute, an array of arrows (i.e. points for each arrow)
+    self.arrows = [None] * number_of_arrows
 
   # Let's define a simple behaviour
-  def what_is_my_name(self):
-    return self.name
+  def how_many_arrows(self):
+    return self.number_of_arrows
 
 # Now let's create an object using our new class
-myobj = MyFirstClass("Larry Okinaka")
-print(myobj.what_is_my_name())
+myobj = MyFirstClass(6)
+print(myobj.how_many_arrows())
 ```
