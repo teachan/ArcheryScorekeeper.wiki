@@ -39,7 +39,7 @@ E.g.
 Fraction(2,3)
 ```
 
-# Functions (Custom)
+### Functions (Custom)
 
 You can create your own function with the `def` keyword. You can make it require any number of arguments (i.e. parameters), including zero.
 
@@ -55,7 +55,7 @@ def caller(mode, arg1, arg2):
   return combined_value
 ```
 
-# Classes (Custom)
+### Classes (Custom)
 
 You can create your own classes with the `class` keyword. That means that you choose what the attributes and behaviours that pertain to the objects which your class spawns.
 
